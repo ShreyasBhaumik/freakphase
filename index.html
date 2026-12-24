@@ -1,27 +1,460 @@
-<!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Shreyas — personal homepage, developer archive and digital zine">
-<title>freakphase// — personal homepage</title><link rel="stylesheet" href="styles.css">
-</head><body><div class="page">
-<div class="utility"><span>INDEPENDENT WEB ZINE & PERSONAL HOMEPAGE</span><span>BEST VIEWED WITH CURIOSITY ✳ <b id="clock">00:00:00</b></span></div>
-<header><div><small>THE PERSONAL ARCHIVE OF</small><a class="logo" href="#home">freakphase<span>//</span></a><div class="tagline">code / theory / experiments / other obsessions</div></div><div class="stamp">NO ALGORITHM<strong>JUST<br>INTERESTS</strong>EST. MMXXVI</div></header>
-<nav><a href="#home">[ home ]</a><a href="#projects">[ projects ]</a><a href="#zine">[ zine ]</a><a href="#notes">[ notes ]</a><a href="#about">[ about ]</a><a href="mailto:hello@example.com">[ contact ]</a></nav>
-<main id="home">
-<section class="hero"><div class="art"><div class="sun"></div><div class="orbit"></div><div class="terminal"><div class="termhead">visitor@freakphase:~ <span>_ □ ×</span></div><div class="termtext"><p class="dim">/* welcome to the weird little corner */</p><p><i>guest@web:~$</i> whoami</p><p class="out">a curious human building things.</p><p><i>guest@web:~$</i> explore --all</p><p class="out">systems · mathematics · physics · art</p><p><i>guest@web:~$</i> <b class="cursor">█</b></p></div></div><small class="caption">FIG. 01 — SOMEWHERE BETWEEN ORDER & CHAOS</small><small class="vertical">TRANSMISSION RECEIVED // 22.5726° N</small></div>
-<div class="intro"><div class="tape"></div><small>HELLO, INTERNET STRANGER <b>✳</b></small><h1>I'm <em>Shreyas.</em><br>Welcome to my<br>corner of the web.</h1><p>Mathematics enthusiast, developer, reader and permanent work in progress. I like understanding how things work — from abstract structures to the machines running beneath our screens.</p><p>This is my personal archive: projects, notes, experiments, films, books and occasional rabbit holes.</p><a class="link" href="#about">a little more about me ↗</a><div class="scribble">stay<br>curious!</div></div></section>
-<div class="ticker">OPEN SOURCE ✳ MATHEMATICS ✳ LINUX ✳ COMPUTATIONAL PHYSICS ✳ FILMS ✳ BOOKS ✳ STRANGE IDEAS ✳ OPEN SOURCE ✳</div>
-<section class="section" id="projects"><div class="heading"><div><small>01 / THE WORKSHOP</small><h2>Things I've been building<span>.</span></h2></div><small>CODE THAT ESCAPED THE TERMINAL →</small></div>
-<div class="cards">
-<article class="card dark"><div class="meta">SYS.001 <label>IN PROGRESS</label></div><div class="symbol">⌘<sup>_</sup></div><h3>NebulaOS</h3><p>An exploration of operating-system fundamentals, low-level programming and the architecture beneath the desktop.</p><div class="tags">C　 ASSEMBLY　 OS DEV</div><a href="https://github.com/ShreyasBhaumik/NebulaOS" target="_blank" rel="noreferrer">OPEN REPOSITORY ↗</a></article>
-<article class="card cream"><div class="meta">MATH.002 <label>EXPERIMENTAL</label></div><div class="symbol math">∫ ∂ ∇</div><h3>Numerical Methods Toolkit</h3><p>Root finding, numerical integration and ODE solvers — mathematical ideas turned into working code.</p><div class="tags">PYTHON　 NUMERICS　 MATHS</div><a href="#notes">SOURCE / NOTES ↗</a></article>
-<article class="card pink"><div class="meta">LAB.003 <label>IN THE LAB</label></div><div class="symbol wave">∿ ∿ ∿</div><h3>Computational Physics</h3><p>Small simulations and visual experiments exploring differential equations, geometry and physical systems.</p><div class="tags">C++　 PYTHON　 PHYSICS</div><a href="#notes">VIEW RESEARCH NOTES ↗</a></article>
-</div><p class="footnote">* A workshop is never really finished. More experiments are being assembled.</p></section>
-<div class="columns"><section class="section" id="zine"><div class="heading"><div><small>02 / THE ZINE</small><h2>Dispatches<span>.</span></h2></div><b class="sticker">VOL. 01</b></div>
-<article class="entry"><small>FIELD NOTE — 001</small><h3>Why I still love the old internet</h3><p>Personal websites, strange hyperlinks, guestbooks and the joy of stumbling into something unexpected.</p><a href="mailto:hello@example.com?subject=Old%20internet%20zine">READ / WRITE SOON ↗</a></article>
-<article class="entry"><small>MARGINALIA — 002</small><h3>Notes from a mathematical rabbit hole</h3><p>A growing collection of ideas, proofs, diagrams and questions worth keeping around.</p><a href="#notes">BROWSE THE NOTEBOOK ↗</a></article></section>
-<section class="section" id="notes"><div class="heading"><div><small>03 / THE NOTEBOOK</small><h2>Currently curious about<span>.</span></h2></div></div>
-<ul class="notes"><li><b>01</b> Linux kernel internals & memory management</li><li><b>02</b> Differential geometry and general relativity</li><li><b>03</b> Numerical methods for physical systems</li><li><b>04</b> Fuchsian groups and fractal geometry</li><li><b>05</b> How computers actually work</li></ul><blockquote>"The important thing is to never stop questioning."<small>— a note to self</small></blockquote></section></div>
-<section class="about" id="about"><div class="asterisk">✳</div><div><small>04 / THE HUMAN BEHIND THE SCREEN</small><h2>Not a brand. Just a person on the internet.</h2><p>I enjoy mathematics, theoretical physics, systems programming, cinema, literature and learning how seemingly unrelated things connect. This site is deliberately personal, slightly unfinished and always evolving.</p></div><a href="mailto:hello@example.com">SAY HELLO ↗</a></section></main>
-<footer><div><strong>freakphase//</strong><span>HANDMADE ON PLANET EARTH</span><span>© 2026</span></div><small>NO TRACKERS. NO FEED. NO HUSTLE. <span>MADE WITH HTML, CSS & CURIOSITY.</span><a href="#home">BACK TO TOP ↑</a></small></footer>
-</div><script src="script.js"></script></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#e9e5d8">
+  <meta name="description" content="freakphase// — Shreyas' personal corner of the internet. Mathematics, physics, code, cinema and other obsessions.">
+
+  <title>freakphase// — An independent internet experiment</title>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="page">
+
+  <!-- TOP BAR -->
+  <div class="utility">
+    <span>INDEPENDENT INTERNET EXPERIMENT · EST. 2026</span>
+    <span>YOU ARE CONNECTED <b class="blink">●</b></span>
+    <span>LOCAL TIME: <b id="clock">00:00:00</b></span>
+  </div>
+
+  <!-- OLD WEB NOTICE -->
+  <div class="old-web-banner">
+    <span>Welcome to my little corner of the internet.</span>
+    <span class="blink">✳ SITE UNDER CONSTRUCTION ✳</span>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <div>
+      <a href="#home" class="logo">freakphase<span>//</span></a>
+      <div class="tagline">An archive of ideas, experiments &amp; curiosities.</div>
+    </div>
+
+    <div class="stamp">
+      <span>PERSONAL</span>
+      <strong>NO. 001</strong>
+      <span>INTERNET ZINE</span>
+    </div>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="#home">[ HOME ]</a>
+    <a href="#projects">[ PROJECTS ]</a>
+    <a href="#zine">[ ZINE ]</a>
+    <a href="#notes">[ NOTES ]</a>
+    <a href="#about">[ ABOUT ]</a>
+    <a href="#guestbook">[ GUESTBOOK ]</a>
+  </nav>
+
+  <!-- HERO -->
+  <main id="home">
+
+    <section class="hero">
+
+      <!-- VISUAL / TERMINAL -->
+      <div class="art">
+
+        <div class="sun"></div>
+        <div class="orbit"></div>
+
+        <div class="vertical">INDEPENDENT THOUGHT // VOL. 001</div>
+
+        <div class="terminal">
+
+          <div class="termhead">
+            <span>freakphase_terminal.exe</span>
+            <span>● ● ●</span>
+          </div>
+
+          <div class="termtext">
+            <p class="dim"># system initialization</p>
+            <p><i>guest@freakphase</i>:~$ whoami</p>
+            <p class="out">Shreyas — independent thinker.</p>
+
+            <p><i>guest@freakphase</i>:~$ interests --list</p>
+            <p class="out">mathematics</p>
+            <p class="out">theoretical physics</p>
+            <p class="out">software &amp; systems</p>
+            <p class="out">cinema / literature</p>
+
+            <p><i>guest@freakphase</i>:~$ status</p>
+            <p class="out">Always under construction.</p>
+
+            <p><i>guest@freakphase</i>:~$ <span class="cursor">_</span></p>
+          </div>
+
+        </div>
+
+        <div class="caption">
+          FIG. 001 — A SMALL EXPERIMENT IN EXISTENCE.
+        </div>
+
+      </div>
+
+      <!-- INTRO -->
+      <div class="intro">
+
+        <div class="tape"></div>
+
+        <small><b>✳</b> HELLO, INTERNET. THIS IS MY SPACE.</small>
+
+        <h1>
+          Curious about<br>
+          almost <em>everything.</em>
+        </h1>
+
+        <p>
+          Welcome to freakphase// — a personal archive of things
+          I find interesting, difficult, beautiful, or occasionally
+          completely incomprehensible.
+        </p>
+
+        <p>
+          Mathematics, physics, programming, films, books,
+          experiments and the occasional existential detour.
+        </p>
+
+        <a href="#projects" class="link">EXPLORE THE ARCHIVE →</a>
+
+        <div class="scribble">stay curious.</div>
+
+      </div>
+
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker">
+      MATHEMATICS ✳ PHYSICS ✳ CODE ✳ CINEMA ✳ LITERATURE ✳
+      EXPERIMENTS ✳ IDEAS ✳ THE INTERNET ✳ MATHEMATICS ✳
+      PHYSICS ✳ CODE ✳ CINEMA ✳
+    </div>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+
+      <div class="heading">
+        <div>
+          <small>01 / SELECTED WORK</small>
+          <h2>Things I've <span>built.</span></h2>
+        </div>
+        <small>EXPERIMENTS, PROJECTS &amp; RESEARCH</small>
+      </div>
+
+      <div class="cards">
+
+        <!-- PROJECT 1 -->
+        <article class="card dark">
+
+          <div class="meta">
+            <span>PROJECT_001</span>
+            <label>MATHEMATICS</label>
+          </div>
+
+          <div class="symbol">∫</div>
+
+          <h3>Mathematical Research</h3>
+
+          <p>
+            Exploring mathematical structures, analysis,
+            differential equations and their connections
+            to physical phenomena.
+          </p>
+
+          <div class="tags">
+            ANALYSIS / GEOMETRY / PDE / RESEARCH
+          </div>
+
+          <a href="#zine">EXPLORE RESEARCH →</a>
+
+        </article>
+
+        <!-- PROJECT 2 -->
+        <article class="card cream">
+
+          <div class="meta">
+            <span>PROJECT_002</span>
+            <label>SOFTWARE</label>
+          </div>
+
+          <div class="symbol math">⌘</div>
+
+          <h3>Software Experiments</h3>
+
+          <p>
+            Small software projects, programming experiments,
+            algorithms and explorations into how digital systems
+            work beneath the surface.
+          </p>
+
+          <div class="tags">
+            PYTHON / C / ALGORITHMS / SYSTEMS
+          </div>
+
+          <a href="https://github.com/ShreyasBhaumik" target="_blank" rel="noopener noreferrer">VIEW GITHUB →</a>
+
+        </article>
+
+        <!-- PROJECT 3 -->
+        <article class="card pink">
+
+          <div class="meta">
+            <span>PROJECT_003</span>
+            <label>PHYSICS</label>
+          </div>
+
+          <div class="wave">〰</div>
+
+          <h3>Physics &amp; Geometry</h3>
+
+          <p>
+            An ongoing exploration of spacetime geometry,
+            gravitational phenomena, mathematical physics
+            and the structures underlying reality.
+          </p>
+
+          <div class="tags">
+            GENERAL RELATIVITY / GEOMETRY / PHYSICS
+          </div>
+
+          <a href="#notes">READ MY NOTES →</a>
+
+        </article>
+
+      </div>
+
+      <div class="footnote">
+        * SOME PROJECTS ARE WORKS IN PROGRESS. THAT IS KIND OF THE POINT.
+      </div>
+
+    </section>
+
+    <!-- ZINE AND NOTES -->
+    <div class="columns">
+
+      <!-- ZINE -->
+      <section class="section" id="zine">
+
+        <div class="heading">
+          <div>
+            <small>02 / THE ZINE</small>
+            <h2>Research <span>files.</span></h2>
+          </div>
+
+          <div class="sticker">READ<br>MORE</div>
+        </div>
+
+        <article class="entry">
+
+          <small>RESEARCH / MATHEMATICS</small>
+
+          <h3>Fuzzy Relations &amp; Rainfall Time Series</h3>
+
+          <p>
+            A binary fuzzy relation-based approach to supplementing
+            rainfall time series over an Indian meteorological subdivision.
+          </p>
+
+          <a href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer">
+            FIND PUBLICATION ↗
+          </a>
+
+        </article>
+
+        <article class="entry">
+
+          <small>RESEARCH / MATHEMATICAL PHYSICS</small>
+
+          <h3>Hypersingular Integral Equations</h3>
+
+          <p>
+            Exploring applications of hypersingular integral
+            equations in the context of wave-structure interactions.
+          </p>
+
+          <a href="#about">MORE ABOUT MY WORK ↗</a>
+
+        </article>
+
+        <article class="entry">
+
+          <small>RESEARCH / GEOMETRY</small>
+
+          <h3>Geometry of Spacetime</h3>
+
+          <p>
+            Notes and ongoing explorations into differential geometry,
+            general relativity, black-hole spacetimes and wave propagation.
+          </p>
+
+          <a href="#notes">BROWSE NOTES ↗</a>
+
+        </article>
+
+      </section>
+
+      <!-- NOTES -->
+      <section class="section" id="notes">
+
+        <div class="heading">
+          <div>
+            <small>03 / FIELD NOTES</small>
+            <h2>Current <span>obsessions.</span></h2>
+          </div>
+        </div>
+
+        <ul class="notes">
+
+          <li>
+            <b>01.</b>
+            Differential geometry &amp; topology
+          </li>
+
+          <li>
+            <b>02.</b>
+            Partial differential equations
+          </li>
+
+          <li>
+            <b>03.</b>
+            General relativity &amp; cosmology
+          </li>
+
+          <li>
+            <b>04.</b>
+            Hyperbolic geometry &amp; dynamics
+          </li>
+
+          <li>
+            <b>05.</b>
+            Algorithms and computational experiments
+          </li>
+
+          <li>
+            <b>06.</b>
+            Cinema, literature &amp; visual culture
+          </li>
+
+        </ul>
+
+        <blockquote>
+          "The important thing is not to stop questioning."
+
+          <small>— ALBERT EINSTEIN</small>
+        </blockquote>
+
+      </section>
+
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+
+      <div class="asterisk">✳</div>
+
+      <div>
+        <small>04 / THE PERSON BEHIND THE SCREEN</small>
+
+        <h2>A little about me.</h2>
+
+        <p>
+          I'm Shreyas, a mathematics graduate interested in the
+          intersection of mathematics, physics and computation.
+          I enjoy studying difficult ideas, building things,
+          reading, watching films and following questions wherever
+          they happen to lead.
+          This website is my little corner of the internet —
+          an evolving collection of work, thoughts and experiments.
+        </p>
+      </div>
+
+      <a href="https://github.com/ShreyasBhaumik"
+         target="_blank"
+         rel="noopener noreferrer">
+        GITHUB ↗
+      </a>
+
+    </section>
+
+    <!-- GUESTBOOK -->
+    <section class="section" id="guestbook">
+
+      <div class="heading">
+        <div>
+          <small>05 / THE GUESTBOOK</small>
+          <h2>Leave a <span>trace.</span></h2>
+        </div>
+
+        <div class="construction">
+          UNDER CONSTRUCTION
+        </div>
+      </div>
+
+      <div class="retro-box guestbook">
+
+        <p>
+          Remember when websites had guestbooks?
+          Let's bring that back.
+        </p>
+
+        <p>
+          If you found something interesting here,
+          have a suggestion, or simply want to say hello,
+          drop me a message.
+        </p>
+
+        <a href="mailto:YOUR_EMAIL_HERE">
+          SIGN THE GUESTBOOK →
+        </a>
+
+      </div>
+
+      <p class="footnote">
+        NO TRACKING. NO ALGORITHMS. JUST A PERSON ON THE INTERNET.
+      </p>
+
+    </section>
+
+    <!-- WEBRING -->
+    <div class="webring">
+
+      <span>✳ THE INTERNET USED TO BE INTERESTING ✳</span>
+
+      <a href="#home">[ HOME ]</a>
+      <span>—</span>
+      <a href="#projects">[ PROJECTS ]</a>
+      <span>—</span>
+      <a href="#about">[ ABOUT ]</a>
+
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <div>
+      <strong>freakphase//</strong>
+      <span>MADE WITH CURIOSITY &amp; A LITTLE OBSESSION.</span>
+    </div>
+
+    <small>
+      <span>© 2026 SHREYAS</span>
+      <span>INDEPENDENTLY PUBLISHED ON THE INTERNET.</span>
+      <a href="#home">BACK TO TOP ↑</a>
+    </small>
+
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
